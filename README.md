@@ -1,20 +1,66 @@
-<h1 align="center">Hi 👋, I'm Arjun Satheesh</h1>
-<h3 align="center">A passionate still doubt about it....</h3>
+<div align="center">
 
-- 👨‍💻 All of my projects are available at [https://arjsatheesh.github.io/arjunsatheesh.github.io/](https://arjsatheesh.github.io/arjunsatheesh.github.io/)
+<img src="profile/cards/01-header.svg" width="100%" alt="Arjun Satheesh GitHub Header" />
 
-- 📝 I regularly write articles on [https://boxd.it/68aYL](https://boxd.it/68aYL)
+<br />
 
-- 📫 How to reach me **arjunkrishnagudy1@gmail.com**
+<a href="https://github.com/Arjsatheesh">
+  <img src="https://komarev.com/ghpvc/?username=Arjsatheesh&color=FF8A3D&style=for-the-badge" alt="Profile views" />
+</a>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+<br /><br />
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arjsatheesh/arjsatheesh/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arjsatheesh/arjsatheesh/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/arjsatheesh/arjsatheesh/output/github-contribution-grid-snake.svg">
-</picture>
+<img src="profile/cards/02-about.svg" width="100%" alt="About Arjun Satheesh Chat" />
+
+<br /><br />
+
+<img src="profile/cards/03-tech-stack.svg" width="100%" alt="3D Orbiting Tech Stack" />
+
+<br /><br />
+
+<img src="profile/cards/04a-stats.svg" width="49%" alt="GitHub Stats 3D Bars and Rank" />
+<img src="profile/cards/04b-languages.svg" width="49%" alt="Most Used Languages 3D Donut" />
+
+<br /><br />
+
+<img src="profile/cards/05-streak.svg" width="100%" alt="Contribution Streak" />
+
+<br /><br />
+
+<img src="profile/cards/06-tetris.svg" width="100%" alt="Contribution Tetris" />
+
+<br /><br />
+
+<img src="profile/cards/07-activity.svg" width="100%" alt="60 Day 3D Activity Ribbon" />
+
+<br /><br />
+
+<img src="profile/cards/08-trophies.svg" width="100%" alt="Trophy Cabinet" />
+
+<br /><br />
+
+<img src="profile/cards/09-achievements.svg" width="100%" alt="GitHub Achievements" />
+
+<br /><br />
+
+<img src="profile/cards/10-competitive.svg" width="100%" alt="Competitive Programming" />
+
+<br /><br />
+
+<img src="profile/cards/11-projects.svg" width="100%" alt="Pinned Projects" />
+
+<br /><br />
+
+<a href="mailto:arjunkrishnagudy1@gmail.com"><img src="profile/cards/btn-gmail.svg" width="13.4%" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/arjunn-satheesh"><img src="profile/cards/btn-linkedin.svg" width="13.4%" alt="LinkedIn" /></a>
+<a href="https://github.com/Arjsatheesh"><img src="profile/cards/btn-github.svg" width="13.4%" alt="GitHub" /></a>
+<a href="https://leetcode.com/"><img src="profile/cards/btn-leetcode.svg" width="13.4%" alt="LeetCode" /></a>
+<a href="https://www.codechef.com/"><img src="profile/cards/btn-codechef.svg" width="13.4%" alt="CodeChef" /></a>
+<a href="https://www.geeksforgeeks.org/"><img src="profile/cards/btn-geeksforgeeks.svg" width="13.4%" alt="GeeksforGeeks" /></a>
+<a href="https://www.hackerrank.com/"><img src="profile/cards/btn-hackerrank.svg" width="13.4%" alt="HackerRank" /></a>
+
+<br /><br />
+
+<img src="profile/cards/12-footer.svg" width="100%" alt="Footer" />
+
+</div>
