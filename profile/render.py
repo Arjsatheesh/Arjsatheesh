@@ -621,6 +621,13 @@ def fetch_achievements(username: str) -> tuple[list[dict[str, str]], bool]:
 
 
 def fetch_avatar_image(username: str) -> Image.Image:
+    local_avatar = ROOT / "avatar.jpg"
+    if local_avatar.exists():
+        try:
+            return Image.open(local_avatar).convert("RGB").resize((240, 240), Image.Resampling.LANCZOS)
+        except Exception:
+            pass
+
     urls = [
         f"https://avatars.githubusercontent.com/{username}?size=320",
         f"https://github.com/{username}.png?size=320",
