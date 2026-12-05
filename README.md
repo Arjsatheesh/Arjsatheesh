@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="profile/cards/01-header.svg" width="100%" alt="Arjun Satheesh GitHub Header" />
+<img src="profile/cards/01-header.svg?v=2" width="100%" alt="Arjun Satheesh GitHub Header" />
 
 <br />
 
@@ -10,7 +10,7 @@
 
 <br /><br />
 
-<img src="profile/cards/02-about.svg" width="100%" alt="About Arjun Satheesh Chat" />
+<img src="profile/cards/02-about.svg?v=2" width="100%" alt="About Arjun Satheesh Chat" />
 
 <br /><br />
 
