@@ -66,7 +66,7 @@ PROFILE_CONFIG: dict[str, Any] = {
     "status": "Open to UAE IT & Ops roles",
     "email": "arjunkrishnagudy1@gmail.com",
     "linkedin": "https://www.linkedin.com/in/arjunn-satheesh",
-    "portfolio": "https://arjsatheesh.github.io/arjunsatheesh.github.io/",
+    "portfolio": "https://arjsatheesh.github.io/",
     "platforms": [
         {
             "name": "LeetCode",
@@ -144,7 +144,7 @@ PROFILE_CONFIG: dict[str, Any] = {
             "lang": "JavaScript",
             "tech": ["threedotjs", "javascript", "html5", "css"],
             "color": C_BUTTER,
-            "url": "https://github.com/Arjsatheesh/arjunsatheesh.github.io",
+            "url": "https://github.com/Arjsatheesh/arjsatheesh.github.io",
         },
     ],
     "chat": [
